@@ -306,7 +306,7 @@ async function fetchLatestRepos() {
     }
     const data = await response.json();
     const mapped = data
-      .filter((item) => item.name !== "rohmas.github.io" && item.name !== "rohmats")
+      .filter((item) => item.name !== "rohmats.github.io" && item.name !== "rohmats")
       .map((item) => ({
         name: item.name,
         description: item.description || "",
