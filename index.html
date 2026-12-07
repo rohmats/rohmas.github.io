@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohmat S (rohmats) - Data Science, Machine Learning &amp; Engineering</title>
+  <meta name="description" content="Halaman pribadi Rohmat S (rohmats). Kumpulan proyek Data Science, Machine Learning, MLOps, dan perangkat bantu berbasis web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#atas" aria-label="Beranda Rohmat S">
+        <span class="brand-mark" aria-hidden="true">RS</span>
+        <span class="brand-text">rohmats</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#proyek">Proyek Pilihan</a>
+        <a href="#repositori">Repositori</a>
+        <a href="#fokus">Fokus Teknis</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="btn-ghost" aria-label="Ubah tema warna" aria-pressed="false">
+          <span class="theme-label">Mode Terang</span>
+        </button>
+        <button type="button" id="menu-toggle" class="btn-ghost menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi seluler" hidden>
+      <a href="#proyek">Proyek Pilihan</a>
+      <a href="#repositori">Repositori</a>
+      <a href="#fokus">Fokus Teknis</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <section id="atas" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow-line">Rohmat S / @rohmats</p>
+          <h1>Membangun alur data, model ML, dan alat web yang langsung dipakai.</h1>
+          <p class="lead">
+            Saya menulis kode di persimpangan Data Science, Machine Learning, dan rekayasa perangkat lunak praktis. Dari gudang data lokal dengan SQLMesh, pipeline MLOps prediksi churn, sampai dasbor pemantauan harga emas dan informasi publik.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#proyek">Lihat Proyek Pilihan</a>
+            <a class="btn-secondary" href="https://github.com/rohmats" target="_blank" rel="noopener noreferrer">Buka Profil GitHub</a>
+          </div>
+        </div>
+
+        <aside class="hero-index" aria-label="Ringkasan aktivitas repositori">
+          <h2 class="panel-title">Catatan Ruang Kerja</h2>
+          <dl class="workbench-list">
+            <div class="workbench-row">
+              <dt>Peran utama</dt>
+              <dd>Data Science &amp; Machine Learning enthusiast</dd>
+            </div>
+            <div class="workbench-row">
+              <dt>Bahasa harian</dt>
+              <dd>Python, TypeScript, JavaScript, SQL</dd>
+            </div>
+            <div class="workbench-row">
+              <dt>Proyek terbaru</dt>
+              <dd><a href="https://github.com/rohmats/sitrep-osint" target="_blank" rel="noopener noreferrer">sitrep-osint</a></dd>
+            </div>
+            <div class="workbench-row">
+              <dt>Repositori publik</dt>
+              <dd>12 repositori di GitHub</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="proyek" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Proyek Pilihan</h2>
+          <p class="section-desc">Beberapa pekerjaan dari repositori GitHub yang mewakili arah eksplorasi saat ini.</p>
+        </div>
+
+        <div class="featured-layout">
+          <article class="project-lead">
+            <div class="project-meta">
+              <span class="tag-lang">JavaScript</span>
+              <span class="meta-date">Diperbarui Nov 2026</span>
+            </div>
+            <h3>sitrep-osint</h3>
+            <p>
+              Dasbor pemantauan informasi waktu nyata yang menggabungkan berita global, pantauan media sosial (X dan Threads), visualisasi geospasial interaktif, pelacakan cuaca dan bencana, data pasar, serta umpan TV dan CCTV langsung dalam satu tampilan terpadu.
+            </p>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/rohmats/sitrep-osint" target="_blank" rel="noopener noreferrer">Lihat kode di GitHub</a>
+            </div>
+          </article>
+
+          <div class="project-stack">
+            <article class="project-item">
+              <div class="project-meta">
+                <span class="tag-lang">TypeScript &amp; Python</span>
+                <span class="meta-date">Diperbarui Okt 2026</span>
+              </div>
+              <h3>antam-gold-price</h3>
+              <p>
+                Aplikasi pemantau harga jual, beli, dan selisih (spread) emas ANTAM yang berjalan di Streamlit dan Vercel agar perbandingan harian lebih cepat dibaca.
+              </p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/rohmats/antam-gold-price" target="_blank" rel="noopener noreferrer">Lihat kode di GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-meta">
+                <span class="tag-lang">HTML &amp; Python</span>
+                <span class="meta-date">MLOps</span>
+              </div>
+              <h3>mlops-project-customer-churn</h3>
+              <p>
+                Proyek MLOps menyeluruh untuk prediksi customer churn, mencakup alur pelatihan model, pelacakan eksperimen, hingga penyajian hasil prediksi.
+              </p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/rohmats/mlops-project-customer-churn" target="_blank" rel="noopener noreferrer">Lihat kode di GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-meta">
+                <span class="tag-lang">SQLMesh</span>
+                <span class="meta-date">Data Warehouse</span>
+              </div>
+              <h3>sqlmesh-lhkpn</h3>
+              <p>
+                Eksperimen membangun gudang data lokal dengan SQLMesh untuk mengolah dan memodelkan data LHKPN secara terstruktur dan dapat diulang.
+              </p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/rohmats/sqlmesh-lhkpn" target="_blank" rel="noopener noreferrer">Lihat kode di GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="repositori" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head repo-head">
+          <div>
+            <h2>Indeks Repositori</h2>
+            <p class="section-desc">Daftar repositori publik dari akun <a class="inline-link" href="https://github.com/rohmats" target="_blank" rel="noopener noreferrer">github.com/rohmats</a>. Gunakan filter atau muat ulang langsung dari GitHub API.</p>
+          </div>
+          <button type="button" id="refresh-repos" class="btn-secondary">Muat ulang dari GitHub</button>
+        </div>
+
+        <div class="repo-controls">
+          <div class="filter-group" role="tablist" aria-label="Filter berdasarkan bahasa pemrograman">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-lang="all">Semua</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-lang="Python">Python</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-lang="TypeScript">TypeScript</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-lang="JavaScript">JavaScript</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-lang="other">Lainnya</button>
+          </div>
+
+          <div class="search-wrap">
+            <label for="repo-search" class="visually-hidden">Cari nama atau deskripsi repositori</label>
+            <input type="search" id="repo-search" class="search-input" placeholder="Cari repositori..." autocomplete="off">
+          </div>
+        </div>
+
+        <div id="repo-status" class="repo-status" aria-live="polite"></div>
+
+        <div id="repo-list" class="repo-list"></div>
+
+        <div id="repo-empty" class="state-box" hidden>
+          <p class="state-title">Tidak ada repositori yang cocok.</p>
+          <p class="state-desc">Ubah kata kunci pencarian atau pilih filter bahasa lain.</p>
+          <button type="button" id="reset-filters" class="btn-secondary">Tampilkan semua repositori</button>
+        </div>
+
+        <div id="repo-error" class="state-box state-error" hidden>
+          <p class="state-title">Gagal mengambil data terbaru dari GitHub.</p>
+          <p id="repo-error-detail" class="state-desc">Menampilkan salinan daftar repositori yang tersimpan.</p>
+          <button type="button" id="retry-repos" class="btn-secondary">Coba muat ulang</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="fokus" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Fokus Teknis</h2>
+          <p class="section-desc">Perangkat dan pendekatan yang paling sering muncul di proyek-proyek di atas.</p>
+        </div>
+
+        <div class="focus-columns">
+          <div class="focus-group">
+            <h3>Data, Pemodelan &amp; MLOps</h3>
+            <p>
+              Pengolahan data terstruktur dan siklus model machine learning dari notebook eksplorasi hingga pipeline yang bisa dijalankan ulang.
+            </p>
+            <ul class="plain-list">
+              <li>Python dan Jupyter Notebook untuk analisis, screener saham, dan optimasi portofolio</li>
+              <li>SQLMesh untuk pemodelan gudang data lokal yang terversi</li>
+              <li>Alur MLOps end-to-end untuk prediksi churn dan pelacakan eksperimen</li>
+            </ul>
+          </div>
+
+          <div class="focus-group">
+            <h3>Antarmuka Web &amp; Otomasi</h3>
+            <p>
+              Membangun tampilan ringkas atau skrip otomatisasi agar data dan informasi lebih cepat diakses tanpa langkah berulang.
+            </p>
+            <ul class="plain-list">
+              <li>TypeScript, JavaScript, dan Streamlit untuk dasbor harga emas dan pemantauan OSINT</li>
+              <li>Skrip Python untuk otomasi snapshot layar dan integrasi model Gemini</li>
+              <li>Deployment ringan ke Vercel, Streamlit Cloud, dan GitHub Pages</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Rohmat S (rohmats)</p>
+        <p class="footer-note">Halaman personal di rohmas.github.io. Dibangun tanpa pelacak dan tanpa aset pihak ketiga yang memblokir muatan.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/rohmats" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/rohmats/rohmas.github.io" target="_blank" rel="noopener noreferrer">Kode Sumber Halaman</a>
+        <a href="#atas">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
