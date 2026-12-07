@@ -255,16 +255,40 @@ function renderRepos() {
   repoListEl.appendChild(fragment);
 }
 
-filterButtons.forEach((btn) => {
+function selectFilterTab(targetBtn, moveFocus = false) {
+  filterButtons.forEach((item) => {
+    const isSelected = item === targetBtn;
+    item.classList.toggle("is-active", isSelected);
+    item.setAttribute("aria-selected", String(isSelected));
+    item.setAttribute("tabindex", isSelected ? "0" : "-1");
+  });
+  state.lang = targetBtn.dataset.lang || "all";
+  if (moveFocus) {
+    targetBtn.focus();
+  }
+  renderRepos();
+}
+
+filterButtons.forEach((btn, index) => {
   btn.addEventListener("click", () => {
-    filterButtons.forEach((item) => {
-      item.classList.remove("is-active");
-      item.setAttribute("aria-selected", "false");
-    });
-    btn.classList.add("is-active");
-    btn.setAttribute("aria-selected", "true");
-    state.lang = btn.dataset.lang || "all";
-    renderRepos();
+    selectFilterTab(btn);
+  });
+
+  btn.addEventListener("keydown", (event) => {
+    let nextIndex = null;
+    if (event.key === "ArrowRight") {
+      nextIndex = (index + 1) % filterButtons.length;
+    } else if (event.key === "ArrowLeft") {
+      nextIndex = (index - 1 + filterButtons.length) % filterButtons.length;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = filterButtons.length - 1;
+    }
+    if (nextIndex !== null) {
+      event.preventDefault();
+      selectFilterTab(filterButtons[nextIndex], true);
+    }
   });
 });
 
@@ -277,15 +301,15 @@ if (searchInput) {
 
 if (resetBtn) {
   resetBtn.addEventListener("click", () => {
-    state.lang = "all";
     state.query = "";
     if (searchInput) searchInput.value = "";
-    filterButtons.forEach((item) => {
-      const isAll = item.dataset.lang === "all";
-      item.classList.toggle("is-active", isAll);
-      item.setAttribute("aria-selected", String(isAll));
-    });
-    renderRepos();
+    const allBtn = filterButtons.find((item) => item.dataset.lang === "all");
+    if (allBtn) {
+      selectFilterTab(allBtn);
+    } else {
+      state.lang = "all";
+      renderRepos();
+    }
   });
 }
 

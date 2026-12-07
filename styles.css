@@ -14,6 +14,7 @@ html[data-theme="dark"] {
   --surface: #181c24;
   --surface-hover: #1f242f;
   --border: #2a303c;
+  --control-border: #606a7c;
   --text: #eaecef;
   --text-muted: #a1aab8;
   --accent: #e5a93b;
@@ -30,10 +31,11 @@ html[data-theme="light"] {
   --surface: #ffffff;
   --surface-hover: #f2f0ea;
   --border: #d6d2c6;
+  --control-border: #787368;
   --text: #17191e;
   --text-muted: #525866;
-  --accent: #a86406;
-  --accent-hover: #8f5304;
+  --accent: #824c00;
+  --accent-hover: #6a3d00;
   --accent-ink: #ffffff;
   --error-bg: #fdf1f2;
   --error-border: #d99aa1;
@@ -252,7 +254,7 @@ input:disabled {
 .btn-secondary {
   background-color: var(--surface);
   color: var(--text);
-  border-color: var(--border);
+  border-color: var(--control-border);
 }
 
 .btn-secondary:hover {
@@ -263,7 +265,7 @@ input:disabled {
 .btn-ghost {
   background-color: transparent;
   color: var(--text);
-  border-color: var(--border);
+  border-color: var(--control-border);
   padding: 8px 14px;
   font-size: 0.875rem;
 }
@@ -417,7 +419,6 @@ h1 {
   padding: 24px;
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
   border-radius: var(--radius-md);
 }
 
@@ -526,7 +527,7 @@ h1 {
   font-weight: 500;
   color: var(--text-muted);
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 1px solid var(--control-border);
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
@@ -555,7 +556,7 @@ h1 {
   font-size: 0.9375rem;
   color: var(--text);
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 1px solid var(--control-border);
   border-radius: var(--radius-sm);
 }
 
@@ -760,6 +761,11 @@ h1 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .project-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .focus-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -798,6 +804,10 @@ h1 {
   .featured-layout {
     grid-template-columns: 1.05fr 1fr;
     gap: 24px;
+  }
+
+  .project-stack {
+    grid-template-columns: 1fr;
   }
 
   .repo-list {
